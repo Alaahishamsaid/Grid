@@ -1,0 +1,363 @@
+body{
+    margin: 0;
+}
+section .row {  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 25%;
+    grid-template-rows: 1fr 1fr 1fr 0.5fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "iphone iphone learn-more learn-more"
+    "keyboard imac imac icloud"
+    "games MuchBetter MuchBetter icloud"
+    "twitter much tv tv";
+    
+}
+
+@font-face {
+    font-family: font-1;
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: font-2;
+    src: url(../fonts/Arvo-Regular.ttf);
+}
+@font-face {
+    font-family: font-3;
+    src: url(../fonts/OpenSans-VariableFont_wdth\,wght.ttf);
+}
+
+.iphone { 
+    grid-area: iphone; 
+    background-color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+}
+
+.learn-more { 
+    grid-area: learn-more; 
+    background-color: #F7F8F9;
+    margin: 0;
+    padding: 0;
+}
+
+.keyboard { 
+    grid-area: keyboard; 
+    background-color: #F05638;
+    margin: 0;
+    padding: 0;
+}
+
+.imac {
+     grid-area: imac; 
+     background-color: #FFFFFF;
+     margin: 0;
+    padding: 0;
+}
+
+.icloud { 
+    grid-area: icloud; 
+    background-color: #8F76BC;
+    margin: 0;
+    padding: 0;
+}
+
+.games { 
+    grid-area: games; 
+    background-color: #F7F8F9;
+    margin: 0;
+    padding: 0;
+}
+
+.MuchBetter { 
+    grid-area: MuchBetter; 
+    background-color: #93B6B7;
+    margin: 0;
+    padding: 0;
+}
+
+.twitter { 
+    grid-area: twitter; 
+    background-color: #38D5F4;
+    margin: 0;
+    padding: 0;
+}
+
+.much { 
+    grid-area: much; 
+    background-color: #F7F8F9;
+    margin: 0;
+    padding: 0;
+}
+
+.tv { 
+    grid-area: tv; 
+    background-color: #2C2C2C;
+    margin: 0;
+    padding: 0;
+}
+.iphone h3{
+    font-size: 22px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: font-2;
+}
+.iphone div{
+    font-size: 13px;
+    font-weight: 700;
+    color: #9fa3a7;
+    font-family: font-1;
+}
+.iphone .font{
+    font-size: 14px;
+    font-weight: 400;
+    color: #9fa3a7;
+    font-family:  font-1 ;
+}
+.learn-more div{
+    font-size: 13px;
+    font-weight: 700;
+    color: #9fa3a7;
+    font-family: font-1;
+}
+.learn-more h1{
+    font-size: 48px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 58px;
+    font-family: font-2;
+    margin-top: 17px;
+
+}
+.learn-more a{
+    color: #27B9C2;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: font-3;
+}
+.keyboard h3{
+    font-size: 22px;
+    color: #FFFFFF;
+    font-weight: 700;
+    line-height: 30px;
+    font-family: font-2;
+}
+.keyboard a{
+    color: #ffc80a;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: font-3;
+    text-decoration: none;
+}
+.imac img{
+    display: block;
+    transform: translateX(-50%);
+    width: 72%;
+}
+.imac h3{
+    font-size: 22px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: font-2;
+}
+.imac .font{
+    font-size: 14px;
+    font-weight: 400;
+    color: #9fa3a7;
+    font-family: font-3;
+    line-height: 25px;
+}
+.imac div{
+    font-size: 13px;
+    font-weight: 700;
+    color: #9fa3a7;
+    font-family: font-1;
+}
+.imac a{
+    color: #27B9C2;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: font-3;
+    text-decoration: none;
+    word-spacing: 5px;
+    
+}
+.icloud .rounded-circle{
+    background-color: #8166B0;
+}
+.icloud img{
+    width: 80%;
+}
+.icloud .field{
+    background-color: #8B72B6;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 700;
+    font-family: font-3;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icloud .rounded-pill i{
+    color: #ffc80a;
+    font-size: 12px;
+}
+.icloud .rounded-circle .text-white{
+    font-size: 11px;
+    font-weight: 700;
+    font-family: font-1;
+    text-transform: uppercase;
+    word-spacing: 13px;
+}
+.icloud h2{
+    font-size: 32px;
+    color: white;
+    font-family: font-2;
+    font-weight: 700;
+    margin: 10px;
+}
+.icloud .font{
+    font-size: 14px;
+    font-weight: 400;
+    color: #FFFFFF;
+    font-family:  font-3 ;
+    line-height: 25px;
+}
+.icloud button{
+    background-color: #FFC80A;
+    border-color: transparent;
+    width: 45%;
+    margin-top: 20px;
+}
+.icloud a{
+    color: #333333;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: font-3;
+    text-transform: uppercase;
+}
+.games h3{
+    font-size: 22px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 30px;
+    font-family: font-2;
+}
+.games a{
+    color: #27B9C2;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: font-3;
+    text-decoration: none;
+}
+
+.games img{
+    transform: translateX(-10%);
+}
+.fig{
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    width: 85%;
+    height: 60%;
+    transform: translateY(22%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.fig img{
+    transform: translateX(-10%);
+    display: block;
+    width: 95%;
+    
+}
+.MuchBetter .field{
+    color: #FFFFFF;
+    font-size: 8px;
+    font-weight: 700;
+    font-family: font-3;
+    width: 95%;
+    height: 20px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    position: relative;
+    
+}
+.MuchBetter .field::after{
+    content: 'BEST CHOICE';
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 700;
+    font-family: font-3;
+    text-align: center;
+    padding-top: 4px;
+    position: absolute;
+    width: 12%;
+    height: 100%;
+    background-color: #F05638;
+    border-radius: 7px;
+    bottom: 7px;
+    left:15px;
+
+}
+.MuchBetter h3{
+    font-size: 22px;
+    font-family: font-2;
+    font-weight: 700;
+
+}
+.twitter .rounded-circle{
+    background-color: #35CFED;
+    width: 65%;
+    height: 110%;
+    border-radius: 50%;
+}
+.twitter img{
+    width: 20%;
+}
+.twitter h3{
+    font-size: 22px;
+    font-weight: 400;
+    font-family: font-2;
+    line-height: 30px;
+
+}
+.much .field{
+    background-color: #7BC424;
+    color: #FFFFFF;
+    font-size: 8px;
+    font-weight: 700;
+    font-family: font-3;
+    width: fit-content;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.much div{
+    font-size: 22px;
+    font-weight: 400;
+    color: #333333;
+    font-family: font-2;
+    line-height: 30px;
+}
+.tv{
+    justify-content: space-around;
+}
+.tv h3{
+    font-size: 22px;
+    font-weight: 400;
+    font-family: font-2;
+    line-height: 35px;
+}
